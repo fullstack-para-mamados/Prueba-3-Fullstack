@@ -14,9 +14,10 @@ export default function NavbarApp({ titulo = 'Sistema Fullstack' }) {
             <Nav.Link as={NavLink} to="/" end>
               Inicio
             </Nav.Link>
-            <Nav.Link as={NavLink} to="/sucursales">
-              Sucursales
-            </Nav.Link>
+            <Nav.Link as={NavLink} to="/destinos">Destinos</Nav.Link>
+            <Nav.Link as={NavLink} to="/clientes">Pasajeros</Nav.Link>
+            <Nav.Link as={NavLink} to="/paquetes">Paquetes</Nav.Link>
+            <Nav.Link as={NavLink} to="/reservas">Reservas</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>

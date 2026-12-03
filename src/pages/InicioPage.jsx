@@ -7,13 +7,13 @@ export default function InicioPage() {
       <Col md={8}>
         <Card className="shadow-sm">
           <Card.Body className="p-4">
-            <Card.Title as="h2">Panel de Gestión Operativa</Card.Title>
+            <Card.Title as="h2">Nomada Austral</Card.Title  >
             <Card.Text className="text-muted">
-              Aplicación frontend desarrollada en React + Vite conectada a la API RESTful
-              de Spring Boot. Selecciona un módulo para gestionar los registros.
+                Desde este panel puedes gestionar los destinos, los pasajeros,
+                los paquetes turísticos y las reservas de Nómada Austral.
             </Card.Text>
-            <Button as={Link} to="/sucursales" variant="primary">
-              Ir a Gestión de Sucursales
+            <Button as={Link} to="/destinos" variant="primary">
+              Ver Destinos
             </Button>
           </Card.Body>
         </Card>
